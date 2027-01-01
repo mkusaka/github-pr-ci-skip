@@ -1,4 +1,4 @@
-import "@testing-library/jest-dom";
+import "@testing-library/jest-dom/vitest";
 import { fakeBrowser } from "@webext-core/fake-browser";
 import { afterEach, beforeEach } from "vitest";
 
